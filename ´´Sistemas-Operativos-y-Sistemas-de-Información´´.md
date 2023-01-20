@@ -1,4 +1,4 @@
-## ¿Qué es un sistema operativo?
+|## ¿Qué es un sistema operativo?
 
 Un sistema operativo es un conjunto de programas que permite manejar la memoria, disco, medios de almacenamiento de informacion y los diferentes perifericos o recursos de nuestra computadora. Dicho esto es el programa (sofware) mas importante.
  
